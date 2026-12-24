@@ -1,0 +1,6 @@
+services:
+  1-03:
+    image: devopsdockeruh/simple-web-service
+    volumes:
+      - ./log.txt:/usr/src/app/text.log
+    container_name: chal2.1
