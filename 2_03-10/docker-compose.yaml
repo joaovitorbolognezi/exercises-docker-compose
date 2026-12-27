@@ -24,3 +24,5 @@ services:
     container_name: db_readmine
     environment:
       - POSTGRES_PASSWORD=postgres
+    volumes:
+      - ./database:/var/lib/postgresql
