@@ -8,10 +8,13 @@ services:
       - REDIS_HOST=redis
       - POSTGRES_HOST=db
       - POSTGRES_PASSWORD=postgres
+      - REQUEST_ORIGIN=http://localhost:8000   
     restart: unless-stopped
 
   frontend:
-    image: portss/example-frontend
+    build:
+      context: ../example-app/frontend
+      dockerfile: dockerfile
     ports:
       - 5001:5001
 
